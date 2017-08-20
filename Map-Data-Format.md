@@ -1,17 +1,17 @@
 Following a sample of data formats of a Markdown File Header that you have to create to generate a Map. After you find the means of each field.
 
----
-layout: map
-title:  "Tuscany Museums"
-date:   2017-08-15 20:50:24
-description: The map of museums in Tuscany, a Beautiful Region of Italy.
-source: "http://dati.toscana.it/dataset/rt-musei/resource/164d3a36-ede9-44a7-8f01-d9431f9f0cff"
-categories: mappe
-dataset: "tuscany_museums"
-marker:
-  icon: home
-  color: red
-cluster: true
-style: OpenStreetMap.BlackAndWhite
-popup: categoria_prevalente
----
+`---`
+`layout: map`
+`title:  "Tuscany Museums"`
+`date:   2017-08-15 20:50:24`
+`description: The map of museums in Tuscany, a Beautiful Region of Italy.`
+`source: "http://dati.toscana.it/dataset/rt-musei/resource/164d3a36-ede9-44a7-8f01-d9431f9f0cff"`
+`categories: mappe`
+`dataset: "tuscany_museums"`
+`marker:`
+  `icon: home`
+  `color: red`
+`cluster: true`
+`style: OpenStreetMap.BlackAndWhite`
+`popup: categoria_prevalente`
+`---`
