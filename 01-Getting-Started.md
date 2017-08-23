@@ -4,8 +4,33 @@ To see your version of JMAP in action in a very fast way this are the steps to f
 
 * Set your repo as a repo for Github Pages as described [here](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/). Select the `master `view and your JMAP version will be published to `http://your_user.github.io/your_repo` link
 
-* Now you are able to load o modify all the JMAP version in order to add maps! You can work online with web interface of Github or locally committing after you changes. Github Pages will be rebuilt your site and generate the maps in an automatic way!
+* Now you are able to load o modify all the JMAP version in order to add maps directly from Github Web Interface! Github Pages will be rebuilt your site and generate the maps in an automatic way!
 
 * Changes tags in _config.yml to create your website customizations.
 
-If you prefer, you can also build the website by yourself. 
+If you prefer, you can also work locally and build the website by yourself or host the website in your server. In this case:
+
+- Install [Ruby](https://www.ruby-lang.org/it/documentation/installation/)
+- Install [git](https://git-scm.com/downloads)
+
+Using command line shell prompt digit
+
+`gem install bundler`
+
+Fork and clone locally the repo:
+
+`git clone https://github.com/username/jmap.git`
+
+then
+
+`cd jmap`
+
+Install all dependencies of the project 
+
+`bundle install`
+
+Start the site
+
+`bundle exec jekyll serve`
+
+Jekyll generates and starts the website and shows the hyperlink.
