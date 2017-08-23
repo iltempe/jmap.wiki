@@ -1,4 +1,4 @@
-##GITHUB PAGES
+# GITHUB PAGES
 To see your version of JMAP in action in a very fast way this are the steps to follow:
 
 * Fork the [base repo](https://github.com/iltempe/jmap) in your repo. To fork a report [this is the basic procedure](https://help.github.com/articles/fork-a-repo/) 
@@ -9,7 +9,7 @@ To see your version of JMAP in action in a very fast way this are the steps to f
 
 * Changes tags in _config.yml to create your website customizations.
 
-##WITH YOUR HOST
+# WITH YOUR HOST
 If you prefer, you can also work locally and build the website by yourself or host the website in your server. In this case:
 
 - Install [Ruby](https://www.ruby-lang.org/it/documentation/installation/)
