@@ -16,7 +16,7 @@ You can contribute to this project [here](https://github.com/iltempe/jmap)
 
 Read more on [Medium](https://medium.com/@iltempe/jmap-a-map-generator-opensource-ca28db714860)
 
-## Credits
+## Tools Used
 
 JMAP is a collaborative project launched by [Matteo Tempestini](http://iltempe.github.io) to generate a website of maps with [Jekyll](https://jekyllrb.com/).
 
@@ -26,4 +26,4 @@ Maps are generated with [Leaflet](http://leafletjs.com/) and [Icons](http://font
 
 You can find the source code for Jekyll at GitHub: [jekyll](https://github.com/jekyll/jekyll)
 
-Theme is [Mediator](https://github.com/dirkfabisch/mediator)
+Demo WebSite Theme is derived from [Mediator](https://github.com/dirkfabisch/mediator)
