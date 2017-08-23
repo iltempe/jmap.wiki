@@ -15,3 +15,6 @@ Following a sample of data formats of a Markdown File Header that you have to cr
     style: OpenStreetMap.BlackAndWhite
     popup: categoria_prevalente
     ---
+
+
+....continue...
