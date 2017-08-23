@@ -27,3 +27,5 @@ Maps are generated with [Leaflet](http://leafletjs.com/) and [Icons](http://font
 You can find the source code for Jekyll at GitHub: [jekyll](https://github.com/jekyll/jekyll)
 
 Demo WebSite Theme is derived from [Mediator](https://github.com/dirkfabisch/mediator)
+
+![](https://github.com/iltempe/jmap/blob/master/assets/article_images/1.png?raw=true)
