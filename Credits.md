@@ -6,7 +6,7 @@ JMAP is available as open source under the terms of the [MIT License](http://ope
 
 Maps are generated with [Leaflet](http://leafletjs.com/)
 
-Marker has create with these [Icons](http://fontawesome.io/license/)
+Markers are created with these [Icons](http://fontawesome.io/license/)
 
 Leaflet Plugins used:
 - [MarkerCluster](https://github.com/Leaflet/Leaflet.markercluster)
