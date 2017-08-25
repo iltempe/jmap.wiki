@@ -6,11 +6,11 @@ Welcome to the JMAP WIKI!
 
 JMAP is a web map generator based on [Jekyll](https://github.com/jekyll/jekyll).
 
-You can use it to generate maps with tags of map in _maps folder inserted in markdown files and data put in _data folder.
+You can use it to generate maps with tags of map in _maps folder inserted in markdown files and data put in _data folder or you can map your posts.
 
 Actually your dataset can be imported in format defined [in Jekyll](https://jekyllrb.com/docs/datafiles/).
 
-All dataset shall have a "lan" and "lon" fields.
+All dataset shall have a "lat" and "lon" fields.
 
 You can contribute to this project [here](https://github.com/iltempe/jmap)
 
