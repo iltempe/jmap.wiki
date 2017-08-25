@@ -11,7 +11,7 @@ If you want to map you post you have to put in the front matter for example like
     categories: jekyll
     map: "Tuscany Museums"
     lat: 47.6097
-    lng: -122.3331
+    lon: -122.3331
     description: "Seattle is a coastal seaport city and the seat of King County, in the U.S. state of Washington. 
     With an estimated 652,405 residents as of 2013, Seattle is the largest city in the Pacific Northwest region of 
     North America and the fastest-growing major city in the United States. Source: Wikipedia"
@@ -21,4 +21,4 @@ To view the post on a map the important fields are:
 - title: the title of the post that will be insert in marker popup on the map
 - map: the title of the map where you want to see the post
 - lat: latitude location coordinate
-- lng: longitude location coordinate
+- lon: longitude location coordinate
