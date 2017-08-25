@@ -28,12 +28,12 @@ Following a sample of data formats of a Markdown File Header that you have to cr
 * categories: is the category of maps that you are generating
 * dataset: is the name, without extension of the dataset that you want to map
 * marker:
- - icon: is the marker icon, supports these strings: 'home' 'glass' 'flag' 'star' 'bookmark' and [many others](http://fortawesome.github.io/Font-Awesome/icons/)
- - color: is the marker color. Can be 'red', 'darkred', 'orange', 'green', 'darkgreen', 'blue', 'purple', 'darkpuple', 'cadetblue'
+1. icon: is the marker icon, supports these strings: 'home' 'glass' 'flag' 'star' 'bookmark' and [many others](http://fortawesome.github.io/Font-Awesome/icons/)
+2. color: is the marker color. Can be 'red', 'darkred', 'orange', 'green', 'darkgreen', 'blue', 'purple', 'darkpuple', 'cadetblue'
 * view: settings of map view
- - center_lat: latitude of center of the map view (default is set calculating POI positions means)
- - center_lon: longitude of center of the map view (default is set calculating POI positions means)
- - zoom: value of the zoom of the map view (default 6)
+1. center_lat: latitude of center of the map view (default is set calculating POI positions means)
+2. center_lon: longitude of center of the map view (default is set calculating POI positions means)
+3. zoom: value of the zoom of the map view (default 6)
 * cluster: is the clustering option of markers. can be 'true' or 'false'
 * styles: is the map style. Can be 'OpenStreetMap.DE','OpenStreetMap.BlackAndWhite','OpenStreetMap.HOT','Thunderforest.OpenCycleMap','Thunderforest.Transport','Thunderforest.Landscape','Hydda.Full','Stamen.Toner','Stamen.Terrain','Stamen.Watercolor','Esri.WorldStreetMap','Esri.DeLorme','Esri.WorldTopoMap','Esri.WorldImagery','Esri.WorldTerrain','Esri.WorldShadedRelief','Esri.WorldPhysical','Esri.OceanBasemap','Esri.NatGeoWorldMap','Esri.WorldGrayCanvas'
 * popup: is a text field that can be used for popup text
