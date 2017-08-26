@@ -13,6 +13,8 @@ Leaflet Plugins used:
 - [Awesome Markers](https://github.com/lvoogdt/Leaflet.awesome-markers)
 - [Leaflet Providers](https://github.com/leaflet-extras/leaflet-providers)
 
+Streetview is possible thanks to [Mapillary](https://www.mapillary.com/app) data and API.
+
 Project [Jekyll](https://github.com/jekyll/jekyll)
 
 Theme used for the demo website: [Mediator](https://github.com/dirkfabisch/mediator)
