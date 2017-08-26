@@ -18,6 +18,8 @@ Following a sample of data formats of a Markdown File Header that you have to cr
     cluster: true
     style: OpenStreetMap.BlackAndWhite
     popup: categoria_prevalente
+    streetview:
+      mapillary_photo_id: 43Rju2Xtu-QZRNP1umMhlw
     ---
 
 * Layout: is `map`
@@ -37,5 +39,7 @@ Following a sample of data formats of a Markdown File Header that you have to cr
 * cluster: is the clustering option of markers. can be 'true' or 'false'
 * styles: is the map style. Can be 'OpenStreetMap.DE','OpenStreetMap.BlackAndWhite','OpenStreetMap.HOT','Thunderforest.OpenCycleMap','Thunderforest.Transport','Thunderforest.Landscape','Hydda.Full','Stamen.Toner','Stamen.Terrain','Stamen.Watercolor','Esri.WorldStreetMap','Esri.DeLorme','Esri.WorldTopoMap','Esri.WorldImagery','Esri.WorldTerrain','Esri.WorldShadedRelief','Esri.WorldPhysical','Esri.OceanBasemap','Esri.NatGeoWorldMap','Esri.WorldGrayCanvas'
 * popup: is a text field that can be used for popup text
+* streetview
+1. mapillary_photo_id: mapillary photo id to start the streetview. This require in _config.yml file that mapillary_client_id is defined. See [api](https://www.mapillary.com/developer/api-documentation/)
 
 
