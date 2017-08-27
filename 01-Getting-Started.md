@@ -1,3 +1,5 @@
+To reuse this code please consider that this repo has a branch for development (called development) and a branch for deploy of the built demo-website on Github-Pages (the master branch). If you want access to source code you have to switch on development branch.
+
 # GITHUB PAGES
 To see your version of JMAP in action in a very fast way this are the steps to follow:
 
